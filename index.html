@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff4f8">
+<title>Foxy Trend | Jewellery & More</title>
+<style>
+:root{--ink:#2b1830;--pink:#df2476;--gold:#c79b43;--cream:#fffaf5}
+*{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:linear-gradient(145deg,#fff2f8,#fffaf0 55%,#f5f0ff);min-height:100vh;padding:22px 14px 40px}
+main{max-width:480px;margin:auto}.brand{text-align:center;padding:12px 10px 22px}.mark{width:72px;height:72px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;background:linear-gradient(145deg,#f8dca2,#b77a28);color:white;font-family:Georgia,serif;font-size:30px;box-shadow:0 8px 24px #9c6d3b35}.brand h1{font-family:Georgia,serif;font-size:32px;margin:0;letter-spacing:.5px}.brand p{margin:8px 0 0;color:#806b77;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+.panel{background:#fff;border:1px solid #f1dfe8;border-radius:24px;padding:20px;box-shadow:0 12px 35px #5a284015;margin-bottom:18px}.panel h2{text-align:center;font-family:Georgia,serif;margin:0 0 8px;font-size:22px}.sub{text-align:center;color:#8a7b83;font-size:13px;margin:0 0 16px}.stars{text-align:center;color:#d8a43a;font-size:25px;letter-spacing:5px;margin:8px 0 14px}.review{width:100%;min-height:78px;border:1px solid #eadde3;border-radius:12px;padding:12px;font:inherit;resize:vertical}.note{text-align:center;color:#998b92;font-size:11px;margin:9px 0 0}
+.actions{display:grid;gap:13px}.btn{display:flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;color:white;font-weight:700;font-size:17px;border-radius:50px;padding:17px 18px;box-shadow:0 7px 16px #32102a20;transition:transform .15s}.btn:active{transform:scale(.98)}.insta{background:linear-gradient(100deg,#833ab4,#e1306c,#f77737)}.wa{background:#087b4c}.upi{background:linear-gradient(100deg,#1747d1,#176de8)}.flip{background:#202b55}.ico{font-size:22px;min-width:26px}.upi-panel{text-align:center}.upi-panel img{width:min(100%,310px);height:auto;display:block;margin:12px auto;border-radius:12px}.upi-panel p{font-size:13px;color:#766b72;line-height:1.5}.upi-links{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:14px}.upi-links a{padding:12px 5px;border:1px solid #eee2e8;border-radius:12px;text-decoration:none;color:#33283a;font-weight:700;font-size:13px;background:#fff}.foot{text-align:center;color:#9b8b93;font-size:11px;margin-top:22px}
+</style>
+</head>
+<body>
+<main>
+<header class="brand">
+<div class="mark">F</div>
+<h1>Foxy Trend</h1>
+<p>Jewellery • Style • Everyday Elegance</p>
+</header>
+<section class="panel">
+<h2>Rate your experience</h2>
+<p class="sub">We'd love to hear from you</p>
+<div class="stars" aria-label="Five stars">★★★★★</div>
+<textarea class="review" placeholder="Write a few words about your experience…"></textarea>
+<p class="note">This is a review note box; it does not submit or publish reviews.</p>
+</section>
+<nav class="actions" aria-label="Connect with Foxy Trend">
+<a class="btn insta" href="https://www.instagram.com/traditionaljewels.foxytrend/" target="_blank" rel="noopener"><span class="ico">◎</span>Instagram</a>
+<a class="btn wa" href="#" onclick="alert('WhatsApp link will be added by the store owner.');return false;"><span class="ico">◉</span>WhatsApp</a>
+<a class="btn upi" href="upi://pay?pa=9654497729@centralbank&amp;pn=Kamal%20Gupta&amp;cu=INR"><span class="ico">₹</span>Pay via UPI</a>
+<a class="btn flip" href="#" onclick="alert('Flipkart store link will be added by the store owner.');return false;"><span class="ico">🛍</span>Shop on Flipkart</a>
+</nav>
+<section class="panel upi-panel" style="margin-top:18px">
+<h2>Scan to Pay</h2>
+<p>Scan this QR code using any UPI app.</p>
+<img src="upi-qr.webp" alt="Foxy Trend UPI payment QR code">
+<div class="upi-links">
+<a href="upi://pay?pa=9654497729@centralbank&amp;pn=Kamal%20Gupta&amp;cu=INR">UPI App</a>
+<a href="tez://upi/pay?pa=9654497729@centralbank&amp;pn=Kamal%20Gupta&amp;cu=INR">Google Pay</a>
+<a href="phonepe://pay?pa=9654497729@centralbank&amp;pn=Kamal%20Gupta&amp;cu=INR">PhonePe</a>
+</div>
+<p class="note">Please verify the recipient name and amount in your UPI app before paying.</p>
+</section>
+<footer class="foot">Thank you for shopping with Foxy Trend.</footer>
+</main>
+</body>
+</html>
